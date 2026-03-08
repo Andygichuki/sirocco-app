@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <application
+        android:name=".HotelApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SiroccoHotel">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".auth.LoginActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".auth.RegisterActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".auth.ForgotPasswordActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.rooms.RoomsListingActivity" />
+        <activity android:name=".ui.rooms.RoomDetailsActivity" />
+        <activity
+            android:name=".ui.booking.BookingFormActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.booking.BookingConfirmationActivity" />
+        <activity android:name=".ui.activities.ActivitiesListingActivity" />
+        <activity android:name=".ui.activities.ActivityScheduleActivity" />
+        <activity android:name=".ui.food.FoodMenuSelectionActivity" />
+        <activity android:name=".ui.food.FoodItemDetailsActivity" />
+        <activity android:name=".ui.food.CartActivity" />
+        <activity android:name=".ui.dashboard.UserDashboardActivity" />
+        <activity android:name=".ui.dashboard.AdminDashboardActivity" />
+        <activity android:name=".ui.dashboard.MyHistoryActivity" />
+
+        <!-- Admin Management Activities -->
+        <activity android:name=".ui.admin.ManageRoomsActivity" />
+        <activity android:name=".ui.admin.ManageFoodMenuActivity" />
+        <activity android:name=".ui.admin.ManageActivitiesActivity" />
+        <activity android:name=".ui.admin.ManageUsersActivity" />
+        <activity android:name=".ui.admin.AdminAlertsActivity" />
+        <activity android:name=".ui.admin.ManagePostsActivity" />
+        <activity android:name=".ui.admin.AdminMenuActivity" />
+        <activity android:name=".ui.admin.AddRoomActivity" />
+        <activity android:name=".ui.admin.AddActivityActivity" />
+        <activity android:name=".ui.admin.AddFoodActivity" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>

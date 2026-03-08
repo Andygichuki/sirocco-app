@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Sirocco Hotel</string>
+    <string name="welcome_message">Welcome to Sirocco Hotel</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="forgot_password">Forgot Password</string>
+    <string name="rooms">Rooms</string>
+    <string name="room_details">Room Details</string>
+    <string name="booking_form">Booking Form</string>
+    <string name="booking_confirmation">Booking Confirmation</string>
+    <string name="activities">Activities</string>
+    <string name="activity_schedule">Activity Schedule</string>
+    <string name="food_menu">Food Menu</string>
+    <string name="user_dashboard">User Dashboard</string>
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="food_item_details">Food Item Details</string>
+
+    <string name="room_deluxe">Deluxe Room</string>
+    <string name="available">Available</string>
+    <string name="room_101">Room 101</string>
+    <string name="price_150">$150 / night</string>
+    <string name="room_desc_placeholder">Room description goes here</string>
+    <string name="max_2_guests">Max 2 guests</string>
+</resources>
